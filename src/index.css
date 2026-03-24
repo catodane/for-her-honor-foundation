@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* If you have your Google Fonts from before, keep them below the import */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
+
+body {
+  background-color: #F9F7F2;
+  color: #2D4F36;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+.font-serif-display {
+  font-family: "Playfair Display", Georgia, serif;
+}
