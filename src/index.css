@@ -3,9 +3,20 @@
 /* If you have your Google Fonts from before, keep them below the import */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Playfair+Display:ital,wght@0,700;1,400&display=swap');
 
+:root {
+  --ivory: #F9F7F2;
+  --green: #2D4F36;
+  --green-light: #3a6347;
+  --gold: #C5A059;
+  --gold-pale: rgba(197, 160, 89, 0.15);
+  --gold-border: rgba(197, 160, 89, 0.3);
+  --text: #1a2e1f;
+  --text-muted: #5a7260;
+}
+
 body {
-  background-color: #F9F7F2;
-  color: #2D4F36;
+  background-color: var(--ivory);
+  color: var(--text);
   font-family: Inter, system-ui, sans-serif;
 }
 
